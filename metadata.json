@@ -1,0 +1,6 @@
+{
+  "name": "VoxForge Studio",
+  "description": "AI voiceover and text-to-speech studio with male and female voices, accent controls, multi-speaker dialogue, custom voice design, dark mode, and high-quality offline audio export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
